@@ -11,6 +11,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Math
 |  |
 | ------- |
+| [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Greedy
 |  |
@@ -46,4 +47,8 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
 <!---LeetCode Topics End-->
