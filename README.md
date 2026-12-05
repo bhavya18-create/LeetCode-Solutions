@@ -6,6 +6,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Array
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Math
@@ -21,6 +22,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Sorting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Game Theory
@@ -51,4 +53,28 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
+## Hash Table
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
