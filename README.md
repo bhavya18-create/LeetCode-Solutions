@@ -53,6 +53,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 ## Hash Table
@@ -83,4 +84,16 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0357-count-numbers-with-unique-digits](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
+## String
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
