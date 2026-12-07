@@ -6,12 +6,14 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Array
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Math
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
@@ -92,6 +94,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Bracket Sequences
 |  |
 | ------- |
