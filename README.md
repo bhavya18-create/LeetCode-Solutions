@@ -90,11 +90,13 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 ## Stack
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
