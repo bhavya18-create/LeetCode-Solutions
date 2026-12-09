@@ -40,10 +40,12 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -54,6 +56,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Two Pointers
 |  |
 | ------- |
