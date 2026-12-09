@@ -94,6 +94,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -102,6 +103,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
+| [2390-removing-stars-from-a-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -122,4 +124,5 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2390-removing-stars-from-a-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
