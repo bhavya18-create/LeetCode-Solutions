@@ -39,6 +39,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -52,6 +53,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 ## Two Pointers
 |  |
 | ------- |
@@ -134,4 +136,5 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 <!---LeetCode Topics End-->
