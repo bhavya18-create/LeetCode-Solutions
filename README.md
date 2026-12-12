@@ -8,6 +8,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -30,6 +31,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -74,6 +76,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -83,15 +86,18 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 ## Counting
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 ## Quickselect
 |  |
 | ------- |
@@ -107,6 +113,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0394-decode-string) |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
@@ -154,4 +161,8 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
