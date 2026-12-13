@@ -127,6 +127,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0504-base-7](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0504-base-7) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
+| [1844-replace-all-digits-with-characters](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
