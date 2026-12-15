@@ -9,6 +9,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -37,6 +38,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -62,6 +64,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 ## Binary Tree
 |  |
@@ -73,6 +76,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Two Pointers
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 ## Dynamic Programming
@@ -85,6 +89,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 ## Divide and Conquer
 |  |
