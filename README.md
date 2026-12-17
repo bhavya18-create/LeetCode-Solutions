@@ -8,6 +8,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0312-burst-balloons](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0312-burst-balloons) |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
@@ -83,6 +84,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0312-burst-balloons](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0312-burst-balloons) |
 | [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 ## Hash Table
