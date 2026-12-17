@@ -28,6 +28,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2063-vowels-of-all-substrings](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 ## Greedy
 |  |
 | ------- |
@@ -87,6 +88,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0312-burst-balloons](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0312-burst-balloons) |
 | [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
+| [2063-vowels-of-all-substrings](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 ## Hash Table
 |  |
 | ------- |
@@ -137,6 +139,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 | [1844-replace-all-digits-with-characters](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2063-vowels-of-all-substrings](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
@@ -191,4 +194,8 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+## Combinatorics
+|  |
+| ------- |
+| [2063-vowels-of-all-substrings](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 <!---LeetCode Topics End-->
