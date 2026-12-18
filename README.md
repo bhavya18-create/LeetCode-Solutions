@@ -84,6 +84,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -206,4 +207,5 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 <!---LeetCode Topics End-->
