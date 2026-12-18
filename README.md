@@ -56,11 +56,13 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Binary Search Tree
 |  |
@@ -74,6 +76,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0098-validate-binary-search-tree](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Two Pointers
 |  |
@@ -146,6 +149,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0071-simplify-path) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0394-decode-string) |
@@ -198,4 +202,8 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [2063-vowels-of-all-substrings](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
+## Linked List
+|  |
+| ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 <!---LeetCode Topics End-->
