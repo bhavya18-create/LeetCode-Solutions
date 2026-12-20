@@ -167,6 +167,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Recursion
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0394-decode-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0394-decode-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Queue
@@ -206,6 +207,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 ## Linked List
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 <!---LeetCode Topics End-->
