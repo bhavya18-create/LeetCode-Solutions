@@ -11,6 +11,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0312-burst-balloons](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0312-burst-balloons) |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0496-next-greater-element-i](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -98,6 +99,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0496-next-greater-element-i](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 ## Divide and Conquer
 |  |
@@ -154,6 +156,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0394-decode-string) |
+| [0496-next-greater-element-i](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [1544-make-the-string-great](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
@@ -210,4 +213,8 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0025-reverse-nodes-in-k-group](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
