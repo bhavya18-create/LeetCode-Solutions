@@ -14,6 +14,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0496-next-greater-element-i](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
+| [0931-minimum-falling-path-sum](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
@@ -93,6 +94,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0312-burst-balloons](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0312-burst-balloons) |
 | [0343-integer-break](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
+| [0931-minimum-falling-path-sum](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [2063-vowels-of-all-substrings](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/2063-vowels-of-all-substrings) |
 ## Hash Table
 |  |
@@ -217,4 +219,8 @@ My LeetCode problem solutions using Python3 and other programming languages
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+## Matrix
+|  |
+| ------- |
+| [0931-minimum-falling-path-sum](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 <!---LeetCode Topics End-->
