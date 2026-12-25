@@ -16,6 +16,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0931-minimum-falling-path-sum](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -117,6 +118,7 @@ My LeetCode problem solutions using Python3 and other programming languages
 | [0658-find-k-closest-elements](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/bhavya18-create/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
 |  |
 | ------- |
